@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- Empire soldiers in glitter armor. Required apparel is exempt from the kind's apparel budget, as with vanilla cataphracts. -->
+	<!-- Inherit="False": Vanilla Armour Expanded adds marine gloves and boots to CataphractBase, which the armor already covers. -->
 	<PawnKindDef ParentName="CataphractBase" MayRequire="Ludeon.RimWorld.Royalty">
 		<defName>ABT_Empire_GlitterGuardRanged</defName>
 		<label>glitter guard</label>
@@ -11,7 +12,7 @@
 		<weaponTags>
 			<li>SpacerGun</li>
 		</weaponTags>
-		<apparelRequired>
+		<apparelRequired Inherit="False">
 			<li>ABT_Apparel_Ultra_Helmet</li>
 			<li>ABT_Apparel_Ultra_Armor</li>
 		</apparelRequired>
@@ -97,7 +98,7 @@
 		<weaponTags>
 			<li>UltratechMelee</li>
 		</weaponTags>
-		<apparelRequired>
+		<apparelRequired Inherit="False">
 			<li>ABT_Apparel_Ultra_Helmet</li>
 			<li>ABT_Apparel_Ultra_Armor</li>
 		</apparelRequired>
